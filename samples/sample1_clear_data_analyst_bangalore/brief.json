@@ -1,0 +1,249 @@
+{
+  "request": {
+    "role": "Data Analyst",
+    "location": "Bangalore",
+    "details": ""
+  },
+  "summary": "The market for Data Analyst roles in Bangalore shows solid momentum with 46 unique postings retrieved and a wider market size estimate of 197 matches. With 29 jobs posted in the last 7 days and a median age of 4.5 days, demand is active and fresh.",
+  "insights": [
+    {
+      "finding": "There are 46 unique postings retrieved out of a market size estimate of 197 matches.",
+      "dimension": "demand",
+      "n_postings": 46,
+      "confidence": "High"
+    },
+    {
+      "finding": "Hiring is active with 29 postings appearing in the last 7 days and a median post age of 4.5 days.",
+      "dimension": "demand",
+      "n_postings": 29,
+      "confidence": "Medium"
+    },
+    {
+      "finding": "Salary data is sparse, with only 2 postings disclosing pay out of 46.",
+      "dimension": "compensation",
+      "n_postings": 2,
+      "confidence": "Low"
+    },
+    {
+      "finding": "The disclosed median annual salary sits at 1700000.0 INR, with a p25 of 1575000.0 INR and p75 of 1825000.0 INR.",
+      "dimension": "compensation",
+      "n_postings": 2,
+      "confidence": "Low"
+    },
+    {
+      "finding": "Data pipelines and analytics are the most requested skills, each appearing in 5 postings.",
+      "dimension": "skills",
+      "n_postings": 5,
+      "confidence": "Low"
+    },
+    {
+      "finding": "SQL is also a primary requirement, found across 4 postings.",
+      "dimension": "skills",
+      "n_postings": 4,
+      "confidence": "Low"
+    }
+  ],
+  "recommendations": {
+    "suggested_title": "Data Analyst",
+    "salary_band_low": null,
+    "salary_band_high": null,
+    "currency": "INR",
+    "top_skills": [
+      "data pipelines",
+      "analytics",
+      "SQL",
+      "Python",
+      "ETL"
+    ]
+  },
+  "outlook": {
+    "rating": "Competitive",
+    "reason": "Supported by 46 retrieved postings and a market size estimate of 197 matches alongside fresh listings."
+  },
+  "stats": {
+    "demand": {
+      "n_postings": 46,
+      "market_size_estimate": 197,
+      "posted_last_7_days": 29,
+      "posted_last_30_days": 46,
+      "median_age_days": 4.5,
+      "top_employers": [
+        {
+          "name": "TE Connectivity",
+          "postings": 3
+        },
+        {
+          "name": "Natwest Group",
+          "postings": 3
+        },
+        {
+          "name": "Amazon",
+          "postings": 3
+        },
+        {
+          "name": "BlackRock",
+          "postings": 2
+        },
+        {
+          "name": "MiQ",
+          "postings": 2
+        }
+      ]
+    },
+    "compensation": {
+      "currency": "INR",
+      "period": "year",
+      "n_disclosed": 2,
+      "share_disclosed": 0.043,
+      "median": 1700000.0,
+      "p25": 1575000.0,
+      "p75": 1825000.0,
+      "n_predicted_excluded": 0,
+      "n_outliers_dropped": 0,
+      "n_hourly_converted": 0
+    },
+    "skills": [
+      {
+        "skill": "data pipelines",
+        "postings": 5,
+        "share": 0.109
+      },
+      {
+        "skill": "analytics",
+        "postings": 5,
+        "share": 0.109
+      },
+      {
+        "skill": "SQL",
+        "postings": 4,
+        "share": 0.087
+      },
+      {
+        "skill": "Python",
+        "postings": 3,
+        "share": 0.065
+      },
+      {
+        "skill": "ETL",
+        "postings": 3,
+        "share": 0.065
+      },
+      {
+        "skill": "Data Analytics",
+        "postings": 2,
+        "share": 0.043
+      },
+      {
+        "skill": "PySpark",
+        "postings": 2,
+        "share": 0.043
+      },
+      {
+        "skill": "modelling",
+        "postings": 2,
+        "share": 0.043
+      },
+      {
+        "skill": "Data Quality",
+        "postings": 2,
+        "share": 0.043
+      },
+      {
+        "skill": "business intelligence",
+        "postings": 1,
+        "share": 0.022
+      },
+      {
+        "skill": "advanced analytics",
+        "postings": 1,
+        "share": 0.022
+      },
+      {
+        "skill": "procurement strategies",
+        "postings": 1,
+        "share": 0.022
+      },
+      {
+        "skill": "data cleaning",
+        "postings": 1,
+        "share": 0.022
+      },
+      {
+        "skill": "Credit Risk",
+        "postings": 1,
+        "share": 0.022
+      },
+      {
+        "skill": "Risk Analytics",
+        "postings": 1,
+        "share": 0.022
+      },
+      {
+        "skill": "SAS",
+        "postings": 1,
+        "share": 0.022
+      },
+      {
+        "skill": "Automation",
+        "postings": 1,
+        "share": 0.022
+      },
+      {
+        "skill": "data modeling",
+        "postings": 1,
+        "share": 0.022
+      },
+      {
+        "skill": "regulatory reporting",
+        "postings": 1,
+        "share": 0.022
+      },
+      {
+        "skill": "PL/SQL",
+        "postings": 1,
+        "share": 0.022
+      },
+      {
+        "skill": "GIS",
+        "postings": 1,
+        "share": 0.022
+      },
+      {
+        "skill": "geospatial analysis",
+        "postings": 1,
+        "share": 0.022
+      },
+      {
+        "skill": "AWS",
+        "postings": 1,
+        "share": 0.022
+      },
+      {
+        "skill": "dashboards",
+        "postings": 1,
+        "share": 0.022
+      },
+      {
+        "skill": "Analytics Engineering",
+        "postings": 1,
+        "share": 0.022
+      }
+    ],
+    "n_analysed_for_skills": 46
+  },
+  "run_notes": {
+    "questions_asked": [],
+    "postings_fetched": 46,
+    "postings_analysed": 46,
+    "search_retries": 0,
+    "assumptions": [
+      "Location refers to Bangalore, India",
+      "No specific seniority was requested, so standard mid-level roles are assumed",
+      "Standard recency of 30 days applied"
+    ],
+    "warnings": [
+      "Top-up: model fetched 50 postings but the API reports 197 matches; fetched more pages to approach the target of 100.",
+      "Fetch: 150 raw, 80 dropped as off-topic by title, 46 unique relevant postings in total."
+    ]
+  }
+}

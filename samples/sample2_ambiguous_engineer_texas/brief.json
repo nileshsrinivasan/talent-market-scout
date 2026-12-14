@@ -1,0 +1,249 @@
+{
+  "request": {
+    "role": "Engineer",
+    "location": "Texas",
+    "details": ""
+  },
+  "summary": "The talent market for software engineers in Texas shows broad demand with an estimated market size of 4088 total openings. Our retrieved sample contains 95 unique relevant postings, reflecting active hiring across major employers like Deloitte and Oracle.",
+  "insights": [
+    {
+      "finding": "Market demand is robust with an estimated 4088 total openings across Texas, backed by a retrieved sample of 95 postings.",
+      "dimension": "demand",
+      "n_postings": 95,
+      "confidence": "High"
+    },
+    {
+      "finding": "Compensation data was disclosed for 32 postings, revealing a median annual salary of USD 141725.0.",
+      "dimension": "compensation",
+      "n_postings": 32,
+      "confidence": "High"
+    },
+    {
+      "finding": "Full Stack Development is the most requested skill, appearing in 16 postings within the sample.",
+      "dimension": "skills",
+      "n_postings": 16,
+      "confidence": "Medium"
+    },
+    {
+      "finding": "Java and .NET are tied as prominent technical requirements, each appearing in 10 postings.",
+      "dimension": "skills",
+      "n_postings": 10,
+      "confidence": "Medium"
+    },
+    {
+      "finding": "AWS experience is heavily sought after, featured across 9 postings in the retrieved sample.",
+      "dimension": "skills",
+      "n_postings": 9,
+      "confidence": "Low"
+    }
+  ],
+  "recommendations": {
+    "suggested_title": "Software Engineer",
+    "salary_band_low": 132080.0,
+    "salary_band_high": 175812.0,
+    "currency": "USD",
+    "top_skills": [
+      "Full Stack Development",
+      "Java",
+      ".NET",
+      "AWS",
+      "AI",
+      "Generative AI",
+      "Software Engineering",
+      "TypeScript"
+    ]
+  },
+  "outlook": {
+    "rating": "Competitive",
+    "reason": "High demand volume with an estimated 4088 total openings and multiple enterprise employers actively hiring makes this a competitive market."
+  },
+  "stats": {
+    "demand": {
+      "n_postings": 95,
+      "market_size_estimate": 4088,
+      "posted_last_7_days": 95,
+      "posted_last_30_days": 95,
+      "median_age_days": 0.4,
+      "top_employers": [
+        {
+          "name": "Deloitte",
+          "postings": 10
+        },
+        {
+          "name": "Oracle",
+          "postings": 6
+        },
+        {
+          "name": "Accenture",
+          "postings": 6
+        },
+        {
+          "name": "Charles Schwab",
+          "postings": 5
+        },
+        {
+          "name": "Pinnacle Technical Resources",
+          "postings": 5
+        }
+      ]
+    },
+    "compensation": {
+      "currency": "USD",
+      "period": "year",
+      "n_disclosed": 32,
+      "share_disclosed": 0.337,
+      "median": 141725.0,
+      "p25": 132080.0,
+      "p75": 175812.0,
+      "n_predicted_excluded": 62,
+      "n_outliers_dropped": 1,
+      "n_hourly_converted": 0
+    },
+    "skills": [
+      {
+        "skill": "Full Stack Development",
+        "postings": 16,
+        "share": 0.168
+      },
+      {
+        "skill": "Java",
+        "postings": 10,
+        "share": 0.105
+      },
+      {
+        "skill": ".NET",
+        "postings": 10,
+        "share": 0.105
+      },
+      {
+        "skill": "AWS",
+        "postings": 9,
+        "share": 0.095
+      },
+      {
+        "skill": "AI",
+        "postings": 7,
+        "share": 0.074
+      },
+      {
+        "skill": "Generative AI",
+        "postings": 6,
+        "share": 0.063
+      },
+      {
+        "skill": "Software Engineering",
+        "postings": 6,
+        "share": 0.063
+      },
+      {
+        "skill": "back-end development",
+        "postings": 6,
+        "share": 0.063
+      },
+      {
+        "skill": "TypeScript",
+        "postings": 6,
+        "share": 0.063
+      },
+      {
+        "skill": "React",
+        "postings": 6,
+        "share": 0.063
+      },
+      {
+        "skill": "Advanced Analytics",
+        "postings": 5,
+        "share": 0.053
+      },
+      {
+        "skill": "Angular",
+        "postings": 5,
+        "share": 0.053
+      },
+      {
+        "skill": "Machine Learning",
+        "postings": 5,
+        "share": 0.053
+      },
+      {
+        "skill": "REST APIs",
+        "postings": 5,
+        "share": 0.053
+      },
+      {
+        "skill": "SQL Server",
+        "postings": 5,
+        "share": 0.053
+      },
+      {
+        "skill": "C#",
+        "postings": 5,
+        "share": 0.053
+      },
+      {
+        "skill": "Appian",
+        "postings": 4,
+        "share": 0.042
+      },
+      {
+        "skill": "front-end development",
+        "postings": 4,
+        "share": 0.042
+      },
+      {
+        "skill": "Vue.js",
+        "postings": 4,
+        "share": 0.042
+      },
+      {
+        "skill": "automation",
+        "postings": 3,
+        "share": 0.032
+      },
+      {
+        "skill": "Digital Products",
+        "postings": 3,
+        "share": 0.032
+      },
+      {
+        "skill": "UI",
+        "postings": 3,
+        "share": 0.032
+      },
+      {
+        "skill": "SQL",
+        "postings": 3,
+        "share": 0.032
+      },
+      {
+        "skill": "Python",
+        "postings": 3,
+        "share": 0.032
+      },
+      {
+        "skill": "Cloud",
+        "postings": 3,
+        "share": 0.032
+      }
+    ],
+    "n_analysed_for_skills": 95
+  },
+  "run_notes": {
+    "questions_asked": [
+      {
+        "question": "What kind of engineer are you looking for, such as software, civil, or mechanical?",
+        "answer": "Software engineer"
+      }
+    ],
+    "postings_fetched": 95,
+    "postings_analysed": 95,
+    "search_retries": 0,
+    "assumptions": [
+      "Texas = whole state",
+      "No specific seniority specified, targeting general software engineering roles"
+    ],
+    "warnings": [
+      "Fetch: 150 raw, 25 dropped as off-topic by title, 95 unique relevant postings in total."
+    ]
+  }
+}
