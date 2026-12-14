@@ -1,0 +1,15 @@
+langgraph>=1.0
+langchain>=1.0
+langchain-core>=1.0
+langchain-anthropic>=1.0
+python-dotenv>=1.0
+requests>=2.31
+pydantic>=2.6
+streamlit>=1.35
+pytest>=8.0
+# Pinned so that the obscure 'meteorjson' library (blocked by some Windows security policies) is not installed:
+langgraph-sdk<0.4.16
+langsmith<0.16.11
+# Want to use OpenAI or Gemini instead of Claude? Also install ONE of:
+# langchain-openai
+# langchain-google-genai
